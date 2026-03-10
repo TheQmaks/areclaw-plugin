@@ -1,0 +1,43 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "areclaw-plugin",
+  "description": "Android security analysis toolkit for Claude Code — decompilation, traffic interception, Frida instrumentation, secret scanning, API discovery",
+  "owner": {
+    "name": "TheQmaks"
+  },
+  "metadata": {
+    "description": "Full-spectrum Android reverse engineering and security analysis powered by Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "areclaw",
+      "source": "./plugins/areclaw",
+      "description": "Android reverse engineering and security analysis — decompile APKs, intercept traffic, run Frida scripts, scan for secrets, extract APIs, and generate OWASP-aligned security reports. Includes 15 ready-to-use Frida scripts and 6 automation commands.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TheQmaks"
+      },
+      "repository": "https://github.com/TheQmaks/areclaw-plugin",
+      "license": "MIT",
+      "keywords": [
+        "android",
+        "reverse-engineering",
+        "security",
+        "apk",
+        "frida",
+        "decompile",
+        "traffic-interception",
+        "api-extraction",
+        "owasp",
+        "penetration-testing",
+        "ssl-pinning",
+        "root-detection",
+        "dynamic-analysis",
+        "static-analysis",
+        "secret-scanning"
+      ],
+      "category": "security"
+    }
+  ]
+}

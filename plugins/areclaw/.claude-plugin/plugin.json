@@ -1,0 +1,29 @@
+{
+  "name": "areclaw",
+  "version": "1.0.0",
+  "description": "Android reverse engineering and security analysis — decompile APKs, intercept traffic, run Frida scripts, scan for secrets, extract APIs, and generate OWASP-aligned security reports.",
+  "author": {
+    "name": "TheQmaks"
+  },
+  "repository": "https://github.com/TheQmaks/areclaw-plugin",
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "reverse-engineering",
+    "security",
+    "apk",
+    "frida",
+    "decompile",
+    "traffic-interception",
+    "api-extraction",
+    "owasp",
+    "penetration-testing",
+    "ssl-pinning",
+    "root-detection",
+    "dynamic-analysis",
+    "static-analysis",
+    "secret-scanning"
+  ],
+  "skills": "./skills/",
+  "commands": "./commands/"
+}
